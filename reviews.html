@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Reviews & Feedback | Bin Sultan Sweets & Bakers</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Read reviews from customers of Bin Sultan Sweets & Bakers in Latifabad, Hyderabad. Share your experience by submitting a review about our sweets and cakes.">
+    <meta name="keywords" content="bakery feedback Hyderabad, sweets reviews Latifabad, customer testimonials">
+    <link rel="canonical" href="reviews.html">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    
+    <!-- FontAwesome Icon CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Aggregate Review Schema (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Bin Sultan Sweets & Bakers Mithai & Cakes",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.7",
+        "reviewCount": "3",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Page Preloader -->
+    <div class="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Dynamic Search Overlay -->
+    <div class="search-overlay">
+        <button class="search-close" aria-label="Close search">&times;</button>
+        <div class="search-container">
+            <form action="products.html" method="GET" class="search-box">
+                <input type="text" name="search" class="search-input" placeholder="Search sweets, cakes, bakery..." required autocomplete="off">
+                <button type="submit" class="search-submit" aria-label="Search"><i class="fas fa-search"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Bin Sultan<span>.</span></span>
+            </a>
+            <!-- Desktop Nav Menu -->
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link ">Home</a></li>
+                    <li><a href="about.html" class="nav-link ">About Us</a></li>
+                    <li><a href="products.html" class="nav-link ">Products</a></li>
+                    <li><a href="reviews.html" class="nav-link active">Reviews</a></li>
+                    <li><a href="contact.html" class="nav-link ">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="search-toggle-btn" aria-label="Search site"><i class="fas fa-search"></i></button>
+                <button class="theme-toggle-btn" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+                <a href="tel:03103848610" class="btn btn-primary btn-sm"><i class="fas fa-phone-alt" style="margin-right: 8px;"></i> Call Now</a>
+                <button class="mobile-nav-toggle" aria-label="Open navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Slide-out Drawer -->
+    <div class="mobile-menu-overlay"></div>
+    <div class="mobile-menu-drawer">
+        <div class="mobile-menu-header">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Bin Sultan<span>.</span></span>
+            </a>
+            <button class="mobile-menu-close" aria-label="Close menu">&times;</button>
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="mobile-nav-link ">Home</a></li>
+            <li><a href="about.html" class="mobile-nav-link ">About Us</a></li>
+            <li><a href="products.html" class="mobile-nav-link ">Products</a></li>
+            <li><a href="reviews.html" class="mobile-nav-link active">Reviews</a></li>
+            <li><a href="contact.html" class="mobile-nav-link ">Contact Us</a></li>
+        </ul>
+        <div class="mobile-menu-footer">
+            <button class="theme-toggle-btn btn btn-secondary"><i class="fas fa-moon" style="margin-right: 8px;"></i> Switch Theme</button>
+            <a href="tel:03103848610" class="btn btn-primary"><i class="fas fa-phone-alt" style="margin-right: 8px;"></i> Call 0310 3848610</a>
+        </div>
+    </div>
+
+    <!-- Breadcrumb Section -->
+    <section class="breadcrumb-section">
+        <div class="container">
+            <h1>Customer Reviews</h1>
+            <ul class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item">Reviews</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Reviews Grid Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="layout-grid-reviews">
+                <!-- Review List -->
+                <div>
+                    <h3 style="font-size: 1.8rem; margin-bottom: 30px; border-bottom: 2px solid var(--color-border-light); padding-bottom: 12px; color: var(--color-primary);">Customer Testimonials</h3>
+                    
+                    <!-- Static list of reviews -->
+                    <div id="reviewsList" style="display: flex; flex-direction: column; gap: 24px;">
+                        <!-- Review 1 -->
+                        <div class="review-card reveal reveal-up" style="background-color: var(--color-card-light); padding: 30px; border-radius: var(--border-radius-md); border: 1px solid var(--color-border-light); box-shadow: var(--shadow-sm);">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                                <div style="display: flex; align-items: center; gap: 12px;">
+                                    <div style="width: 50px; height: 50px; border-radius: 50%; background-color: var(--color-primary); color: var(--color-white); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; font-weight: bold;">M</div>
+                                    <div>
+                                        <h5 style="font-family: var(--font-body); font-weight: 600; font-size: 1.05rem; margin-bottom: 2px;">Muhammad Ali</h5>
+                                        <span style="font-size: 0.8rem; color: var(--color-text-muted-dark);">Verified Google Reviewer</span>
+                                    </div>
+                                </div>
+                                <div style="color: var(--color-secondary); font-size: 0.9rem;">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <p style="color: var(--color-text-muted-dark); font-size: 0.98rem; line-height: 1.7;">"Amazing taste! The Gulab Jamun was hot and fresh, and their customer service was excellent. Bin Sultan is now our go-to sweets shop in Latifabad."</p>
+                        </div>
+                        
+                        <!-- Review 2 -->
+                        <div class="review-card reveal reveal-up delay-100" style="background-color: var(--color-card-light); padding: 30px; border-radius: var(--border-radius-md); border: 1px solid var(--color-border-light); box-shadow: var(--shadow-sm);">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                                <div style="display: flex; align-items: center; gap: 12px;">
+                                    <div style="width: 50px; height: 50px; border-radius: 50%; background-color: var(--color-primary); color: var(--color-white); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; font-weight: bold;">S</div>
+                                    <div>
+                                        <h5 style="font-family: var(--font-body); font-weight: 600; font-size: 1.05rem; margin-bottom: 2px;">Sarah Khan</h5>
+                                        <span style="font-size: 0.8rem; color: var(--color-text-muted-dark);">Verified Google Reviewer</span>
+                                    </div>
+                                </div>
+                                <div style="color: var(--color-secondary); font-size: 0.9rem;">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                            <p style="color: var(--color-text-muted-dark); font-size: 0.98rem; line-height: 1.7;">"Best bakery in Latifabad Unit 6. Clean, hygienic preparation, and highly reasonable prices. Their dry cakes are absolute perfection for evening tea."</p>
+                        </div>
+
+                        <!-- Review 3 -->
+                        <div class="review-card reveal reveal-up delay-200" style="background-color: var(--color-card-light); padding: 30px; border-radius: var(--border-radius-md); border: 1px solid var(--color-border-light); box-shadow: var(--shadow-sm);">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                                <div style="display: flex; align-items: center; gap: 12px;">
+                                    <div style="width: 50px; height: 50px; border-radius: 50%; background-color: var(--color-primary); color: var(--color-white); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; font-weight: bold;">Z</div>
+                                    <div>
+                                        <h5 style="font-family: var(--font-body); font-weight: 600; font-size: 1.05rem; margin-bottom: 2px;">Zainab Ahmed</h5>
+                                        <span style="font-size: 0.8rem; color: var(--color-text-muted-dark);">Verified Google Reviewer</span>
+                                    </div>
+                                </div>
+                                <div style="color: var(--color-secondary); font-size: 0.9rem;">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <p style="color: var(--color-text-muted-dark); font-size: 0.98rem; line-height: 1.7;">"Their chocolate fudge cake is out of this world. Very rich, perfectly balanced sweetness, and always freshly baked. Highly recommended!"</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Review Form -->
+                <div class="reveal reveal-right" style="position: sticky; top: 100px;">
+                    <div style="background-color: var(--color-card-light); border: 1px solid var(--color-border-light); padding: 30px; border-radius: var(--border-radius-lg); box-shadow: var(--shadow-md);">
+                        <h3 style="font-size: 1.5rem; margin-bottom: 8px;">Share Your Review</h3>
+                        <p style="color: var(--color-text-muted-dark); font-size: 0.9rem; margin-bottom: 24px;">Your feedback helps us maintain our quality standards and improve our recipes.</p>
+                        
+                        <form id="reviewForm">
+                            <!-- Star interactive rating selector -->
+                            <div class="form-group" style="margin-bottom: 20px;">
+                                <label style="display: block; font-size: 0.9rem; font-weight: 500; margin-bottom: 8px;">Your Rating</label>
+                                <div class="star-rating-select" style="color: var(--color-secondary); font-size: 1.5rem; display: flex; gap: 8px; cursor: pointer;">
+                                    <i class="fas fa-star" data-rating="1"></i>
+                                    <i class="fas fa-star" data-rating="2"></i>
+                                    <i class="fas fa-star" data-rating="3"></i>
+                                    <i class="fas fa-star" data-rating="4"></i>
+                                    <i class="fas fa-star" data-rating="5"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group" style="margin-bottom: 20px;">
+                                <label for="rf-name" style="display: block; font-size: 0.9rem; font-weight: 500; margin-bottom: 8px;">Your Name</label>
+                                <input type="text" id="rf-name" placeholder="Enter your full name" required style="width: 100%; padding: 12px; border-radius: var(--border-radius-sm); border: 1px solid var(--color-border-light); background-color: var(--color-bg-light); color: var(--color-text-dark); transition: var(--transition-smooth);">
+                            </div>
+                            
+                            <div class="form-group" style="margin-bottom: 24px;">
+                                <label for="rf-text" style="display: block; font-size: 0.9rem; font-weight: 500; margin-bottom: 8px;">Your Feedback</label>
+                                <textarea id="rf-text" rows="5" placeholder="Share your experience with our sweets or bakers..." required style="width: 100%; padding: 12px; border-radius: var(--border-radius-sm); border: 1px solid var(--color-border-light); background-color: var(--color-bg-light); color: var(--color-text-dark); transition: var(--transition-smooth); resize: vertical;"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Review</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">
+                        <a href="index.html" class="logo">
+                            <span class="logo-text" style="color: var(--color-white);">Bin Sultan<span style="color: var(--color-secondary);">.</span></span>
+                        </a>
+                    </div>
+                    <p class="footer-desc">Your premium destination in Latifabad for fresh traditional sweets, custom cakes, nimco, and baked delicacies. Focusing on hygiene and taste since day one.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" target="_blank" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com" target="_blank" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li class="footer-link-item"><a href="index.html">Home</a></li>
+                        <li class="footer-link-item"><a href="about.html">About Us</a></li>
+                        <li class="footer-link-item"><a href="products.html">All Products</a></li>
+                        <li class="footer-link-item"><a href="reviews.html">Customer Reviews</a></li>
+                        <li class="footer-link-item"><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Categories</h4>
+                    <ul class="footer-links">
+                        <li class="footer-link-item"><a href="products.html">Traditional Sweets</a></li>
+                        <li class="footer-link-item"><a href="products.html">Bakery Products</a></li>
+                        <li class="footer-link-item"><a href="products.html">Celebration Cakes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-desc" style="margin-bottom: 16px;">Subscribe to get updates on seasonal sweets and discount announcements.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required aria-label="Email address">
+                        <button type="submit" class="btn btn-primary" aria-label="Subscribe">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bin Sultan Sweets & Bakers. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-and-conditions.html">Terms & Conditions</a>
+                    <a href="sitemap.html">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Scroll back to top"><i class="fas fa-chevron-up"></i></button>
+
+    <!-- Floating Actions (WhatsApp & Call) -->
+    <div class="floating-actions-container">
+        <a href="https://wa.me/923103848610?text=Hello%20Bin%20Sultan%20Sweets,%20I%20would%20like%20to%20inquire%20about%20ordering." target="_blank" class="btn-floating whatsapp whatsapp-pulse" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp" style="font-size: 2rem;"></i></a>
+        <a href="tel:03103848610" class="btn-floating call" aria-label="Call shop directly"><i class="fas fa-phone-alt" style="font-size: 1.5rem;"></i></a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/script.js" defer></script>
+    <script src="js/dark-mode.js" defer></script>
+    <script src="js/contact.js" defer></script>
+    <script src="js/animations.js" defer></script>
+    
+    <!-- Local Page Controller (Loading custom reviews from LocalStorage) -->
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // Expose function globally so contact.js form submit can trigger reloading reviews
+        window.loadCustomReviews = function() {
+            const stored = JSON.parse(localStorage.getItem('custom_reviews')) || [];
+            
+            // Collect container element
+            const listContainer = document.getElementById('reviewsList');
+            
+            // Preserve the 3 original reviews, remove previously appended dynamic reviews
+            const staticCards = listContainer.querySelectorAll('.review-card:not(.dynamic-review)');
+            
+            // Reset contents
+            listContainer.innerHTML = '';
+            
+            // Prepend new custom reviews from LocalStorage
+            stored.forEach(review => {
+                const card = document.createElement('div');
+                card.className = 'review-card dynamic-review reveal reveal-up revealed'; // show immediately
+                card.style.backgroundColor = 'var(--color-card-light)';
+                card.style.padding = '30px';
+                card.style.borderRadius = 'var(--border-radius-md)';
+                card.style.border = '1px solid var(--color-border-light)';
+                card.style.boxShadow = 'var(--shadow-sm)';
+                
+                // Build Stars Output
+                let starsHtml = '';
+                for (let i = 1; i <= 5; i++) {
+                    if (i <= review.rating) {
+                        starsHtml += '<i class="fas fa-star" style="margin-right: 2px;"></i>';
+                    } else {
+                        starsHtml += '<i class="far fa-star" style="margin-right: 2px;"></i>';
+                    }
+                }
+                
+                card.innerHTML = `
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                        <div style="display: flex; align-items: center; gap: 12px;">
+                            <div style="width: 50px; height: 50px; border-radius: 50%; background-color: var(--color-primary); color: var(--color-white); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; font-weight: bold;">
+                                ${review.name.charAt(0).toUpperCase()}
+                            </div>
+                            <div>
+                                <h5 style="font-family: var(--font-body); font-weight: 600; font-size: 1.05rem; margin-bottom: 2px;">${review.name}</h5>
+                                <span style="font-size: 0.8rem; color: var(--color-text-muted-dark);">${review.date}</span>
+                            </div>
+                        </div>
+                        <div style="color: var(--color-secondary); font-size: 0.9rem;">
+                            ${starsHtml}
+                        </div>
+                    </div>
+                    <p style="color: var(--color-text-muted-dark); font-size: 0.98rem; line-height: 1.7;">"${review.text}"</p>
+                `;
+                listContainer.appendChild(card);
+            });
+            
+            // Append original reviews back
+            staticCards.forEach(card => {
+                listContainer.appendChild(card);
+            });
+        };
+        
+        // Initial load
+        window.loadCustomReviews();
+    });
+    </script>
+</body>
+</html>

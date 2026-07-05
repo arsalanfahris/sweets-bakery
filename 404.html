@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | Bin Sultan Sweets & Bakers</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="robots" content="noindex, follow">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    
+    <!-- FontAwesome Icon CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Sticky Header -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Bin Sultan<span>.</span></span>
+            </a>
+            <!-- Desktop Nav Menu -->
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link ">Home</a></li>
+                    <li><a href="about.html" class="nav-link ">About Us</a></li>
+                    <li><a href="products.html" class="nav-link ">Products</a></li>
+                    <li><a href="reviews.html" class="nav-link ">Reviews</a></li>
+                    <li><a href="contact.html" class="nav-link ">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle-btn" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+                <button class="mobile-nav-toggle" aria-label="Open menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Error Showcase Panel -->
+    <section class="section-padding" style="min-height: 85vh; display: flex; align-items: center; justify-content: center; text-align: center; padding-top: 140px;">
+        <div class="container" style="max-width: 600px;">
+            <div style="font-size: 6rem; color: var(--color-primary); font-family: var(--font-heading); margin-bottom: 20px;">404</div>
+            <h1 style="font-size: 2.2rem; color: var(--color-text-dark); margin-bottom: 16px;">Sweets Cabinet Empty!</h1>
+            <p style="color: var(--color-text-muted-dark); font-size: 1.05rem; margin-bottom: 40px; line-height: 1.7;">We couldn't find the page you are looking for. It might have been moved, deleted, or the URL might have a typo. Try searching below or return home.</p>
+            
+            <!-- Custom Search Block -->
+            <form action="products.html" method="GET" style="position: relative; max-width: 450px; margin: 0 auto 40px auto;">
+                <input type="text" name="search" placeholder="Search sweets, cakes, nimco..." required style="width: 100%; padding: 12px 48px 12px 20px; border-radius: var(--border-radius-full); border: 1px solid var(--color-border-light); background-color: var(--color-card-light); font-size: 1rem; color: var(--color-text-dark); box-shadow: var(--shadow-sm);">
+                <button type="submit" style="position: absolute; right: 20px; top: 50%; transform: translateY(-50%); background: none; border: none; color: var(--color-primary); font-size: 1.1rem; cursor: pointer;" aria-label="Search"><i class="fas fa-search"></i></button>
+            </form>
+            
+            <div>
+                <a href="index.html" class="btn btn-primary"><i class="fas fa-home" style="margin-right: 8px;"></i> Return to Homepage</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bin Sultan Sweets & Bakers. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-and-conditions.html">Terms & Conditions</a>
+                    <a href="sitemap.html">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js" defer></script>
+    <script src="js/dark-mode.js" defer></script>
+</body>
+</html>

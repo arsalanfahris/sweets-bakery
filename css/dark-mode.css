@@ -1,0 +1,109 @@
+/* ==========================================================================
+   Bin Sultan Sweets & Bakers - Dark Mode Overrides
+   ========================================================================== */
+
+body.dark-mode {
+    /* Swap Color Variables for Dark Mode (Deep Espresso Theme) */
+    --color-bg-light: #12100e;       /* Deep dark coffee bean background */
+    --color-card-light: #1d1815;     /* Warm dark wood card background */
+    --color-text-dark: #f5efeb;      /* Soft warm cream text */
+    --color-text-muted-dark: #a6958c;/* Soft warm tan/grey for subtitles */
+    --color-border-light: #2e2621;   /* Subtle dark brown border */
+    
+    /* Modify Shadows for Dark Mode */
+    --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+    --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.6);
+    --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.7);
+}
+
+/* Adjustments for Specific Components in Dark Mode */
+body.dark-mode header {
+    background-color: rgba(18, 16, 14, 0.85);
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+body.dark-mode header.scrolled {
+    background-color: var(--color-bg-light);
+}
+
+body.dark-mode .dropdown-menu {
+    background-color: var(--color-card-light);
+    border-color: var(--color-border-light);
+}
+
+body.dark-mode .theme-toggle-btn:hover,
+body.dark-mode .search-toggle-btn:hover {
+    background-color: var(--color-border-light);
+}
+
+body.dark-mode .mobile-menu-drawer {
+    background-color: var(--color-card-light);
+    border-right-color: var(--color-border-light);
+}
+
+body.dark-mode .mobile-nav-link {
+    border-bottom-color: var(--color-border-light);
+}
+
+body.dark-mode .newsletter-form {
+    background-color: #12100e;
+    border-color: var(--color-border-light);
+}
+
+/* Form controls in Dark Mode */
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+    background-color: #12100e;
+    border-color: var(--color-border-light);
+    color: var(--color-text-dark);
+}
+
+body.dark-mode input:focus,
+body.dark-mode textarea:focus,
+body.dark-mode select:focus {
+    border-color: var(--color-secondary);
+}
+
+/* Category & Product Cards Adjustments */
+body.dark-mode .product-card {
+    background-color: var(--color-card-light);
+    border-color: var(--color-border-light);
+}
+
+body.dark-mode .category-card {
+    background-color: var(--color-card-light);
+    border-color: var(--color-border-light);
+}
+
+/* Review / Testimonial cards */
+body.dark-mode .review-card {
+    background-color: var(--color-card-light);
+    border-color: var(--color-border-light);
+}
+
+/* FAQ Accordions */
+body.dark-mode .faq-item {
+    border-bottom-color: var(--color-border-light);
+}
+
+body.dark-mode .faq-answer {
+    color: var(--color-text-muted-dark);
+}
+
+/* Contact Section & Page elements */
+body.dark-mode .contact-method-card {
+    background-color: var(--color-card-light);
+    border-color: var(--color-border-light);
+}
+
+body.dark-mode .contact-form-wrapper {
+    background-color: var(--color-card-light);
+    border-color: var(--color-border-light);
+}
+
+/* Sitemap Page */
+body.dark-mode .sitemap-category {
+    background-color: var(--color-card-light);
+    border-color: var(--color-border-light);
+}

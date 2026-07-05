@@ -1,0 +1,392 @@
+/* ==========================================================================
+   Bin Sultan Sweets & Bakers - Responsive Styles (Media Queries)
+   ========================================================================== */
+
+/* Large Screens & Desktops (Min Width: 1024px) */
+@media (min-width: 1024px) {
+    .mobile-menu-drawer {
+        display: none !important;
+    }
+}
+
+/* Tablets & Small Laptops (Max Width: 1023px) */
+@media (max-width: 1023px) {
+    :root {
+        --header-height: 70px;
+    }
+    
+    .section-padding {
+        padding: 80px 0;
+    }
+    
+    .section-title {
+        font-size: 2.2rem;
+    }
+    
+    /* Header & Nav */
+    .nav-menu {
+        gap: 20px;
+    }
+    
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+}
+
+/* Mobile Devices (Max Width: 767px) */
+@media (max-width: 767px) {
+    :root {
+        --header-height: 60px;
+    }
+    
+    .section-padding {
+        padding: 60px 0;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .section-header {
+        margin-bottom: 40px;
+    }
+    
+    /* Breadcrumb section */
+    .breadcrumb-section {
+        padding: 80px 0 40px 0;
+    }
+    
+    .breadcrumb-section h1 {
+        font-size: 2rem;
+    }
+    
+    /* Hide Desktop Nav Elements */
+    .nav-menu {
+        display: none;
+    }
+    
+    .header-actions .btn {
+        display: none; /* Hide primary call button in menu for small screens (use floating Call button instead) */
+    }
+    
+    .mobile-nav-toggle {
+        display: flex; /* Show Hamburger */
+    }
+    
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+    
+    .footer-title::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .footer-contact-item {
+        justify-content: center;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+    
+    /* Newsletter form: stack vertically on mobile */
+    .newsletter-form {
+        margin: 0 auto;
+        flex-direction: column;
+        border-radius: var(--border-radius-md);
+        gap: 8px;
+        padding: 8px;
+    }
+    
+    .newsletter-form input {
+        text-align: center;
+    }
+    
+    .newsletter-form button {
+        width: 100%;
+        padding: 10px;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    /* Floating Widgets — smaller and repositioned to avoid overlap */
+    .floating-actions-container {
+        bottom: 20px;
+        left: 20px;
+        gap: 10px;
+    }
+    
+    .btn-floating {
+        width: 46px;
+        height: 46px;
+    }
+    
+    .btn-floating i {
+        font-size: 1.3rem !important;
+    }
+    
+    .btn-floating.whatsapp i {
+        font-size: 1.6rem !important;
+    }
+    
+    .back-to-top {
+        bottom: 20px;
+        right: 20px;
+        width: 42px;
+        height: 42px;
+    }
+    
+    /* Contact info cards: handle text overflow */
+    .contact-info-card {
+        word-break: break-word;
+        overflow-wrap: break-word;
+    }
+}
+
+/* Very Small Mobile Devices (Max Width: 480px) */
+@media (max-width: 480px) {
+    .section-title {
+        font-size: 1.6rem;
+    }
+    
+    .btn {
+        padding: 10px 22px;
+        font-size: 0.9rem;
+    }
+    
+    .logo-text {
+        font-size: 1.25rem;
+    }
+}
+
+/* ==========================================================================
+   Mobile Navigation Drawer (Slide-out menu for mobile devices)
+   ========================================================================== */
+.mobile-menu-drawer {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 280px;
+    height: 100vh;
+    background-color: var(--color-bg-light);
+    border-right: 1px solid var(--color-border-light);
+    z-index: 1002;
+    padding: 30px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    box-shadow: var(--shadow-lg);
+    transition: left 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.mobile-menu-drawer.active {
+    left: 0;
+}
+
+.mobile-menu-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.mobile-menu-close {
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    color: var(--color-text-dark);
+    cursor: pointer;
+    padding: 4px;
+}
+
+.mobile-nav-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.mobile-nav-link {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--color-text-dark);
+    display: block;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.mobile-nav-link:hover,
+.mobile-nav-link.active {
+    color: var(--color-primary);
+    padding-left: 8px;
+}
+
+.mobile-menu-footer {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.mobile-menu-footer .btn {
+    width: 100%;
+}
+
+.mobile-menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(4px);
+    z-index: 1001;
+    opacity: 0;
+    visibility: hidden;
+    transition: var(--transition-smooth);
+}
+
+.mobile-menu-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ==========================================================================
+   Responsive Grid Collapses
+   ========================================================================== */
+@media (max-width: 1023px) {
+    .layout-grid-about,
+    .layout-grid-contact,
+    .layout-grid-reviews,
+    .layout-grid-home-contact {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    /* Collapse form layout to single column on tablets & below to prevent squeezing */
+    .layout-grid-contact-form {
+        grid-template-columns: 1fr !important;
+        gap: 15px;
+    }
+    
+    /* Override grid-column spans on form children for single-column layout */
+    .layout-grid-contact-form .form-group,
+    .layout-grid-contact-form > div,
+    .form-col-full,
+    .form-col-half {
+        grid-column: span 1 !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .layout-grid-about,
+    .layout-grid-contact,
+    .layout-grid-reviews,
+    .layout-grid-home-contact,
+    .layout-grid-home-about,
+    .layout-grid-about-stats {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    /* Reduce body container padding to maximize screen width on mobile */
+    .container {
+        padding: 0 16px;
+    }
+
+    /* Reduce map height on mobile for better scrolling */
+    .contact-map-section {
+        height: 280px;
+    }
+    
+    /* Ensure statistics numbers stack properly */
+    .layout-grid-stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+    }
+    
+    /* Contact form card: reduced padding */
+    .contact-form-card {
+        padding: 24px 20px;
+    }
+    
+    /* Contact form title sizing */
+    .contact-form-card h3 {
+        font-size: 1.5rem !important;
+    }
+    
+    /* Contact form: single column, full-width fields */
+    .layout-grid-contact-form {
+        grid-template-columns: 1fr !important;
+        gap: 14px;
+    }
+    
+    .layout-grid-contact-form .form-group,
+    .layout-grid-contact-form > div,
+    .form-col-full,
+    .form-col-half {
+        grid-column: span 1 !important;
+    }
+    
+    /* Ensure form inputs fill their container */
+    .layout-grid-contact-form input,
+    .layout-grid-contact-form textarea {
+        width: 100%;
+        font-size: 0.95rem;
+    }
+    
+    /* Contact info cards: stack icon and text vertically on very narrow screens */
+    .contact-info-card {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 24px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .layout-grid-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .contact-info-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px 16px;
+        gap: 12px;
+    }
+    
+    .contact-form-card {
+        padding: 20px 16px;
+    }
+    
+    .contact-form-card h3 {
+        font-size: 1.3rem !important;
+    }
+    
+    .contact-form-card p {
+        font-size: 0.88rem !important;
+    }
+    
+    /* Form labels slightly smaller */
+    .layout-grid-contact-form label {
+        font-size: 0.82rem !important;
+    }
+    
+    .layout-grid-contact-form input,
+    .layout-grid-contact-form textarea {
+        padding: 10px !important;
+        font-size: 0.9rem;
+    }
+}
+

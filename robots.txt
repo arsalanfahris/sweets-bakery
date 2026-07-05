@@ -1,0 +1,6 @@
+# robots.txt for Bin Sultan Sweets & Bakers website
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: sitemap.xml
